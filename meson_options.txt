@@ -1,0 +1,3 @@
+option('static', type: 'boolean',
+       value: true,
+       description: 'Build static library in addition to shared')
